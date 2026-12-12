@@ -1,0 +1,40 @@
+{
+  "item": {
+    "id": "psram",
+    "restype": "canopus",
+    "name": "PSRAM",
+    "description": "PSRAW —— 小米手环 10 Pro  的 PSRAM 频率调节工具",
+    "preview": [
+      "media/1000097867.png",
+      "media/1000097868.png",
+      "media/1000097869.png"
+    ],
+    "icon": "media/1000097666.webp",
+    "cover": "media/1000097860.png",
+    "author": [
+      {
+        "name": "ab6",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/psram-1.0.0.canopus",
+      "versionCode": 1,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "canopusManager": {
+      "minVersion": "v0.2.1"
+    }
+  }
+}
